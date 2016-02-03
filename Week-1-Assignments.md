@@ -25,3 +25,4 @@ Week 1 Assignment
 
 [Visit my new code](https://github.com/GVargas/MTEC2250/blob/master/README.md)
 
+![Stanced EM1](https://c1.staticflickr.com/9/8249/8603092119_df92e9caf9_b.jpg)
