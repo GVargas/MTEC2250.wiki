@@ -9,11 +9,10 @@
 * 1x LED
 
 **Photos**
-
-![](https://www.dropbox.com/home/Photos?preview=20160501_121208.jpg)
-![](https://www.dropbox.com/home/Photos?preview=20160501_121227.jpg)
-![](https://www.dropbox.com/home/Photos?preview=20160501_121237.jpg)
-![](https://www.dropbox.com/home/Photos?preview=20160505_122511.jpg)
-![Code](https://www.dropbox.com/home/Photos?preview=Screenshot+(23).png)
+![](https://github.com/GVargas/MTEC2250/blob/master/20160505_122511.jpg)
+![](https://github.com/GVargas/MTEC2250/blob/master/20160501_121227.jpg)
+![](https://github.com/GVargas/MTEC2250/blob/master/20160501_121237.jpg)
+![](https://github.com/GVargas/MTEC2250/blob/master/20160505_122501.jpg)
+![Code](https://github.com/GVargas/MTEC2250/blob/master/Screenshot%20(23).png)
 [Photo Interrupter Video](https://www.dropbox.com/home/Videos?preview=20160505_122326.mp4)
 
