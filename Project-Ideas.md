@@ -2,7 +2,7 @@
 
 
 1. My 1st idea is to create a small "piggy bank" vending machine that dispenses candy when money is inserted into it.
-              https://www.dropbox.com/s/p20vc5t2xff8t6r/MTEC2250%20Presentation%201.pptx?dl=0
+              https://www.dropbox.com/home?preview=MTEC2250+Presentation+1.pptx
 
 2. My 2nd idea was to create a Tic Tac Toe game.
 
