@@ -11,4 +11,4 @@
 ![](https://github.com/GVargas/MTEC2250/blob/master/20160427_195438.jpg)
 ![](https://github.com/GVargas/MTEC2250/blob/master/20160427_195445.jpg)
 ![](https://github.com/GVargas/MTEC2250/blob/master/20160427_195435.jpg)
-[Traffic Light Video](https://www.dropbox.com/home/Photos?preview=20160427_195405.mp4)
+[Video](https://www.dropbox.com/home/Videos?preview=20160427_195405.mp4)
