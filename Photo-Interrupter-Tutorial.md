@@ -13,6 +13,7 @@
 ![](https://github.com/GVargas/MTEC2250/blob/master/20160501_121227.jpg)
 ![](https://github.com/GVargas/MTEC2250/blob/master/20160501_121237.jpg)
 ![](https://github.com/GVargas/MTEC2250/blob/master/20160505_122501.jpg)
-![Code](https://github.com/GVargas/MTEC2250/blob/master/Screenshot%20(23).png)
+[Code](https://github.com/GVargas/MTEC2250/blob/master/Photo_Interrupter_Code.ino)
+
 [Photo Interrupter Video](https://www.dropbox.com/home/Videos?preview=20160505_122326.mp4)
 
