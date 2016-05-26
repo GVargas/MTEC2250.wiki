@@ -4,5 +4,5 @@
 
 [Issues](https://github.com/GVargas/MTEC2250/blob/master/Screenshot%20(33).png)
 
-[Code](https://github.com/GVargas/MTEC2250/blob/master/Screenshot%20(34).png)![]
+[Code](https://github.com/GVargas/MTEC2250/blob/master/Screenshot%20(34).png)
 ![](https://github.com/GVargas/MTEC2250/blob/master/20160524_174348.jpg)
